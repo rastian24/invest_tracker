@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv
+venv/
+ENV/
+env.bak/
+venv.bak/
+# PyCharm
+.idea/
+# VS Code
+.vscode/
